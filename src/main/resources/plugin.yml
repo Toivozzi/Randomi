@@ -1,0 +1,5 @@
+name: Randomi
+Author: Toivow
+version: 1.0
+main: me.Toivow.randomi.Randomi
+api-version: '1.21'
